@@ -1,0 +1,4 @@
+streamlit==1.67.0
+matplotlib==3.11.2
+Markdown==3.11.4
+pymdown-extensions==13.1.2

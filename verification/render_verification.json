@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-01",
+  "method": "真实Chromium访问本地HTTP Markdown预览；KaTeX本地资源渲染",
+  "report_images": 6,
+  "all_images_loaded": true,
+  "rendered_formulas": 7,
+  "formula_errors": 0,
+  "h1_count": 1,
+  "horizontal_overflow_at_1280px": false,
+  "visual_inspection": "已查看输入、BN、ID3、拓展截图及报告公式区域；修复SVG不显示和路径图过大后重新截图。",
+  "screenshot_note": "4张自己项目的真实PNG；教师Playground辅助图单独保存在verification/playground.png。"
+}

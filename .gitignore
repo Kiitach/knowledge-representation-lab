@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+reference/
+output/
+.playwright-cli/
+*.log
+report/*_*_知识表达与推理实验报告.md
+verification/report_preview.html
+report/preview.html
+verification/local_*.json
+data/raw/

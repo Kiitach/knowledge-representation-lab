@@ -1,0 +1,1571 @@
+{
+  "course/BN-alpha0.1/validation": {
+    "n": 800,
+    "accuracy": 0.98875,
+    "macro_f1": 0.9887652826484628,
+    "recall": {
+      "urti": 0.9875,
+      "bron": 0.9875,
+      "pneu": 0.98125,
+      "flu": 0.9875,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        158,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        158,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        157,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        158,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        160
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.45749474978947546,
+    "top3": 1.0,
+    "train_ms": 30.199999979231507,
+    "size": null
+  },
+  "course/BN-alpha1/validation": {
+    "n": 800,
+    "accuracy": 0.9875,
+    "macro_f1": 0.9875074944864689,
+    "recall": {
+      "urti": 0.9875,
+      "bron": 0.98125,
+      "pneu": 0.98125,
+      "flu": 0.9875,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        158,
+        0,
+        0,
+        2,
+        0
+      ],
+      [
+        2,
+        157,
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        3,
+        157,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        158,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        160
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.43808199945488013,
+    "top3": 1.0,
+    "train_ms": 25.697900011437014,
+    "size": null
+  },
+  "course/BN-alpha5/validation": {
+    "n": 800,
+    "accuracy": 0.985,
+    "macro_f1": 0.9849995849311327,
+    "recall": {
+      "urti": 0.98125,
+      "bron": 0.975,
+      "pneu": 0.98125,
+      "flu": 0.9875,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        157,
+        0,
+        0,
+        2,
+        1
+      ],
+      [
+        2,
+        156,
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        3,
+        157,
+        0,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        158,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        160
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.47072075052710716,
+    "top3": 1.0,
+    "train_ms": 18.718899984378368,
+    "size": null
+  },
+  "course/ID3-depth2-leaf8/validation": {
+    "n": 800,
+    "accuracy": 0.65,
+    "macro_f1": 0.6090254523532171,
+    "recall": {
+      "urti": 0.0,
+      "bron": 0.80625,
+      "pneu": 0.61875,
+      "flu": 0.825,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        160
+      ],
+      [
+        0,
+        129,
+        0,
+        0,
+        31
+      ],
+      [
+        0,
+        26,
+        99,
+        0,
+        35
+      ],
+      [
+        0,
+        0,
+        0,
+        132,
+        28
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        160
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.002132749941665679,
+    "train_ms": 49.70890001277439,
+    "size": {
+      "nodes": 7,
+      "leaves": 4,
+      "depth": 2
+    }
+  },
+  "course/ID3-depth4-leaf8/validation": {
+    "n": 800,
+    "accuracy": 0.88375,
+    "macro_f1": 0.883710186996054,
+    "recall": {
+      "urti": 0.7625,
+      "bron": 0.80625,
+      "pneu": 0.925,
+      "flu": 0.925,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        122,
+        0,
+        23,
+        0,
+        15
+      ],
+      [
+        13,
+        129,
+        0,
+        0,
+        18
+      ],
+      [
+        0,
+        2,
+        148,
+        0,
+        10
+      ],
+      [
+        4,
+        0,
+        7,
+        148,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        160
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.004395625910547096,
+    "train_ms": 80.81059998949058,
+    "size": {
+      "nodes": 17,
+      "leaves": 9,
+      "depth": 4
+    }
+  },
+  "course/ID3-depthNone-leaf1/validation": {
+    "n": 800,
+    "accuracy": 0.98375,
+    "macro_f1": 0.9837322057003091,
+    "recall": {
+      "urti": 0.95625,
+      "bron": 0.9875,
+      "pneu": 0.98125,
+      "flu": 0.99375,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        153,
+        0,
+        1,
+        6,
+        0
+      ],
+      [
+        2,
+        158,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        157,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        159,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        160
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.009004749117593747,
+    "train_ms": 161.61539999302477,
+    "size": {
+      "nodes": 215,
+      "leaves": 108,
+      "depth": 16
+    }
+  },
+  "extended/BN-alpha0.1/validation": {
+    "n": 480,
+    "accuracy": 0.9208333333333333,
+    "macro_f1": 0.9187976351591993,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 1.0,
+      "Unstable angina": 0.6833333333333333,
+      "Pericarditis": 1.0
+    },
+    "matrix": [
+      [
+        120,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        120,
+        0,
+        0
+      ],
+      [
+        0,
+        38,
+        82,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        120
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.9800008330785204,
+    "top3": 1.0,
+    "train_ms": 37.722200009739026,
+    "size": null
+  },
+  "extended/BN-alpha1/validation": {
+    "n": 480,
+    "accuracy": 0.9208333333333333,
+    "macro_f1": 0.9187976351591993,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 1.0,
+      "Unstable angina": 0.6833333333333333,
+      "Pericarditis": 1.0
+    },
+    "matrix": [
+      [
+        120,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        120,
+        0,
+        0
+      ],
+      [
+        0,
+        38,
+        82,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        120
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.5432316666580542,
+    "top3": 1.0,
+    "train_ms": 13.370900007430464,
+    "size": null
+  },
+  "extended/BN-alpha5/validation": {
+    "n": 480,
+    "accuracy": 0.9208333333333333,
+    "macro_f1": 0.9187976351591993,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 1.0,
+      "Unstable angina": 0.6833333333333333,
+      "Pericarditis": 1.0
+    },
+    "matrix": [
+      [
+        120,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        120,
+        0,
+        0
+      ],
+      [
+        0,
+        38,
+        82,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        120
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.5183420836450144,
+    "top3": 1.0,
+    "train_ms": 11.603399994783103,
+    "size": null
+  },
+  "extended/ID3-depth2-leaf8/validation": {
+    "n": 480,
+    "accuracy": 0.7770833333333333,
+    "macro_f1": 0.7732005969877399,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 0.825,
+      "Unstable angina": 0.5,
+      "Pericarditis": 0.7833333333333333
+    },
+    "matrix": [
+      [
+        120,
+        0,
+        0,
+        0
+      ],
+      [
+        21,
+        99,
+        0,
+        0
+      ],
+      [
+        23,
+        37,
+        60,
+        0
+      ],
+      [
+        26,
+        0,
+        0,
+        94
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.001910833392078833,
+    "train_ms": 21.776000008685514,
+    "size": {
+      "nodes": 7,
+      "leaves": 4,
+      "depth": 2
+    }
+  },
+  "extended/ID3-depth4-leaf8/validation": {
+    "n": 480,
+    "accuracy": 0.8145833333333333,
+    "macro_f1": 0.8182939107972521,
+    "recall": {
+      "GERD": 0.9583333333333334,
+      "Stable angina": 0.975,
+      "Unstable angina": 0.5416666666666666,
+      "Pericarditis": 0.7833333333333333
+    },
+    "matrix": [
+      [
+        115,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        117,
+        3,
+        0
+      ],
+      [
+        0,
+        55,
+        65,
+        0
+      ],
+      [
+        0,
+        26,
+        0,
+        94
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.0044512495151138864,
+    "train_ms": 36.384600010933354,
+    "size": {
+      "nodes": 34,
+      "leaves": 22,
+      "depth": 4
+    }
+  },
+  "extended/ID3-depthNone-leaf1/validation": {
+    "n": 480,
+    "accuracy": 0.8875,
+    "macro_f1": 0.8871158804264512,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 0.8333333333333334,
+      "Unstable angina": 0.7166666666666667,
+      "Pericarditis": 1.0
+    },
+    "matrix": [
+      [
+        120,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        100,
+        20,
+        0
+      ],
+      [
+        0,
+        34,
+        86,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        120
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.0023220840982200266,
+    "train_ms": 46.323199989274144,
+    "size": {
+      "nodes": 477,
+      "leaves": 323,
+      "depth": 10
+    }
+  },
+  "course/BN-alpha0.1/test": {
+    "n": 1000,
+    "accuracy": 0.979,
+    "macro_f1": 0.9789951646351286,
+    "recall": {
+      "urti": 0.98,
+      "bron": 0.995,
+      "pneu": 0.945,
+      "flu": 0.975,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        196,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        199,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        10,
+        189,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        195,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.3644239997083787,
+    "top3": 1.0,
+    "train_ms": 30.199999979231507,
+    "size": null
+  },
+  "course/BN-alpha1/test": {
+    "n": 1000,
+    "accuracy": 0.977,
+    "macro_f1": 0.9769856677416936,
+    "recall": {
+      "urti": 0.975,
+      "bron": 0.99,
+      "pneu": 0.945,
+      "flu": 0.975,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        195,
+        0,
+        0,
+        4,
+        1
+      ],
+      [
+        1,
+        198,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        10,
+        189,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        195,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.281920799810905,
+    "top3": 1.0,
+    "train_ms": 25.697900011437014,
+    "size": null
+  },
+  "course/BN-alpha5/test": {
+    "n": 1000,
+    "accuracy": 0.974,
+    "macro_f1": 0.9739837167619255,
+    "recall": {
+      "urti": 0.97,
+      "bron": 0.98,
+      "pneu": 0.945,
+      "flu": 0.975,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        194,
+        0,
+        0,
+        4,
+        2
+      ],
+      [
+        1,
+        196,
+        0,
+        0,
+        3
+      ],
+      [
+        1,
+        10,
+        189,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        195,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.26057489949744195,
+    "top3": 1.0,
+    "train_ms": 18.718899984378368,
+    "size": null
+  },
+  "course/ID3-depth2-leaf8/test": {
+    "n": 1000,
+    "accuracy": 0.61,
+    "macro_f1": 0.5678606707745184,
+    "recall": {
+      "urti": 0.0,
+      "bron": 0.77,
+      "pneu": 0.48,
+      "flu": 0.8,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ],
+      [
+        0,
+        154,
+        0,
+        0,
+        46
+      ],
+      [
+        0,
+        51,
+        96,
+        0,
+        53
+      ],
+      [
+        0,
+        0,
+        0,
+        160,
+        40
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.0013907996180932969,
+    "train_ms": 49.70890001277439,
+    "size": {
+      "nodes": 7,
+      "leaves": 4,
+      "depth": 2
+    }
+  },
+  "course/ID3-depth4-leaf8/test": {
+    "n": 1000,
+    "accuracy": 0.858,
+    "macro_f1": 0.8574891334194497,
+    "recall": {
+      "urti": 0.74,
+      "bron": 0.77,
+      "pneu": 0.895,
+      "flu": 0.885,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        148,
+        0,
+        34,
+        0,
+        18
+      ],
+      [
+        23,
+        154,
+        0,
+        0,
+        23
+      ],
+      [
+        0,
+        10,
+        179,
+        0,
+        11
+      ],
+      [
+        10,
+        0,
+        11,
+        177,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.001940599933732301,
+    "train_ms": 80.81059998949058,
+    "size": {
+      "nodes": 17,
+      "leaves": 9,
+      "depth": 4
+    }
+  },
+  "course/ID3-depthNone-leaf1/test": {
+    "n": 1000,
+    "accuracy": 0.975,
+    "macro_f1": 0.9750022517496555,
+    "recall": {
+      "urti": 0.965,
+      "bron": 0.98,
+      "pneu": 0.945,
+      "flu": 0.985,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        193,
+        2,
+        0,
+        5,
+        0
+      ],
+      [
+        1,
+        196,
+        0,
+        0,
+        3
+      ],
+      [
+        1,
+        10,
+        189,
+        0,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        197,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.0030818995437584817,
+    "train_ms": 161.61539999302477,
+    "size": {
+      "nodes": 215,
+      "leaves": 108,
+      "depth": 16
+    }
+  },
+  "extended/BN-alpha0.1/test": {
+    "n": 600,
+    "accuracy": 0.9383333333333334,
+    "macro_f1": 0.9373808261217859,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 1.0,
+      "Unstable angina": 0.7533333333333333,
+      "Pericarditis": 1.0
+    },
+    "matrix": [
+      [
+        150,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        150,
+        0,
+        0
+      ],
+      [
+        0,
+        37,
+        113,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        150
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.3859496666700579,
+    "top3": 1.0,
+    "train_ms": 37.722200009739026,
+    "size": null
+  },
+  "extended/BN-alpha1/test": {
+    "n": 600,
+    "accuracy": 0.9383333333333334,
+    "macro_f1": 0.9373808261217859,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 1.0,
+      "Unstable angina": 0.7533333333333333,
+      "Pericarditis": 1.0
+    },
+    "matrix": [
+      [
+        150,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        150,
+        0,
+        0
+      ],
+      [
+        0,
+        37,
+        113,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        150
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.3819990001405434,
+    "top3": 1.0,
+    "train_ms": 13.370900007430464,
+    "size": null
+  },
+  "extended/BN-alpha5/test": {
+    "n": 600,
+    "accuracy": 0.9383333333333334,
+    "macro_f1": 0.9373808261217859,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 1.0,
+      "Unstable angina": 0.7533333333333333,
+      "Pericarditis": 1.0
+    },
+    "matrix": [
+      [
+        150,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        150,
+        0,
+        0
+      ],
+      [
+        0,
+        37,
+        113,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        150
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.42108249908778816,
+    "top3": 1.0,
+    "train_ms": 11.603399994783103,
+    "size": null
+  },
+  "extended/ID3-depth2-leaf8/test": {
+    "n": 600,
+    "accuracy": 0.8216666666666667,
+    "macro_f1": 0.81907966764893,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 0.8533333333333334,
+      "Unstable angina": 0.5666666666666667,
+      "Pericarditis": 0.8666666666666667
+    },
+    "matrix": [
+      [
+        150,
+        0,
+        0,
+        0
+      ],
+      [
+        22,
+        128,
+        0,
+        0
+      ],
+      [
+        30,
+        35,
+        85,
+        0
+      ],
+      [
+        20,
+        0,
+        0,
+        130
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.001646499828590701,
+    "train_ms": 21.776000008685514,
+    "size": {
+      "nodes": 7,
+      "leaves": 4,
+      "depth": 2
+    }
+  },
+  "extended/ID3-depth4-leaf8/test": {
+    "n": 600,
+    "accuracy": 0.8483333333333334,
+    "macro_f1": 0.8503242730186573,
+    "recall": {
+      "GERD": 0.9666666666666667,
+      "Stable angina": 0.9733333333333334,
+      "Unstable angina": 0.5866666666666667,
+      "Pericarditis": 0.8666666666666667
+    },
+    "matrix": [
+      [
+        145,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        146,
+        4,
+        0
+      ],
+      [
+        0,
+        62,
+        88,
+        0
+      ],
+      [
+        0,
+        20,
+        0,
+        130
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.0020826663239859045,
+    "train_ms": 36.384600010933354,
+    "size": {
+      "nodes": 34,
+      "leaves": 22,
+      "depth": 4
+    }
+  },
+  "extended/ID3-depthNone-leaf1/test": {
+    "n": 600,
+    "accuracy": 0.8866666666666667,
+    "macro_f1": 0.8866616294057513,
+    "recall": {
+      "GERD": 1.0,
+      "Stable angina": 0.7666666666666667,
+      "Unstable angina": 0.78,
+      "Pericarditis": 1.0
+    },
+    "matrix": [
+      [
+        150,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        115,
+        35,
+        0
+      ],
+      [
+        0,
+        33,
+        117,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        150
+      ]
+    ],
+    "labels": [
+      "GERD",
+      "Stable angina",
+      "Unstable angina",
+      "Pericarditis"
+    ],
+    "mean_ms": 0.0019476662661569815,
+    "train_ms": 46.323199989274144,
+    "size": {
+      "nodes": 477,
+      "leaves": 323,
+      "depth": 10
+    }
+  },
+  "reproduction/tutorial-pruned/test": {
+    "n": 1000,
+    "accuracy": 0.858,
+    "macro_f1": 0.8574891334194497,
+    "recall": {
+      "urti": 0.74,
+      "bron": 0.77,
+      "pneu": 0.895,
+      "flu": 0.885,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        148,
+        0,
+        34,
+        0,
+        18
+      ],
+      [
+        23,
+        154,
+        0,
+        0,
+        23
+      ],
+      [
+        0,
+        10,
+        179,
+        0,
+        11
+      ],
+      [
+        10,
+        0,
+        11,
+        177,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.0021432004868984222,
+    "train_ms": 57.2999999858439,
+    "size": {
+      "nodes": 17,
+      "leaves": 9,
+      "depth": 4
+    }
+  },
+  "reproduction/tutorial-unpruned/test": {
+    "n": 1000,
+    "accuracy": 0.965,
+    "macro_f1": 0.9649374779189129,
+    "recall": {
+      "urti": 0.945,
+      "bron": 0.955,
+      "pneu": 0.95,
+      "flu": 0.975,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        189,
+        2,
+        1,
+        8,
+        0
+      ],
+      [
+        1,
+        191,
+        5,
+        0,
+        3
+      ],
+      [
+        1,
+        9,
+        190,
+        0,
+        0
+      ],
+      [
+        4,
+        0,
+        1,
+        195,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.00376539962599054,
+    "train_ms": 108.1887999898754,
+    "size": {
+      "nodes": 334,
+      "leaves": 180,
+      "depth": 18
+    }
+  },
+  "reproduction/tutorial-BN/test": {
+    "n": 1000,
+    "accuracy": 0.978,
+    "macro_f1": 0.9779930316818796,
+    "recall": {
+      "urti": 0.98,
+      "bron": 0.99,
+      "pneu": 0.945,
+      "flu": 0.975,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        196,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        1,
+        198,
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        10,
+        189,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        0,
+        195,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.3077121998940129,
+    "top3": 1.0,
+    "train_ms": 0,
+    "size": null
+  },
+  "feature-control/ID3-18-depthNone-leaf1/test": {
+    "n": 1000,
+    "accuracy": 0.967,
+    "macro_f1": 0.9669635824851998,
+    "recall": {
+      "urti": 0.95,
+      "bron": 0.965,
+      "pneu": 0.955,
+      "flu": 0.965,
+      "sinu": 1.0
+    },
+    "matrix": [
+      [
+        190,
+        1,
+        0,
+        9,
+        0
+      ],
+      [
+        2,
+        193,
+        2,
+        0,
+        3
+      ],
+      [
+        2,
+        7,
+        191,
+        0,
+        0
+      ],
+      [
+        5,
+        0,
+        2,
+        193,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        200
+      ]
+    ],
+    "labels": [
+      "urti",
+      "bron",
+      "pneu",
+      "flu",
+      "sinu"
+    ],
+    "mean_ms": 0.0036931002396158874,
+    "train_ms": 0,
+    "size": {
+      "nodes": 274,
+      "leaves": 148,
+      "depth": 16
+    }
+  }
+}

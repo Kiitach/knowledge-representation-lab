@@ -1,0 +1,263 @@
+[
+  {
+    "dataset": "course",
+    "alpha": 0.1,
+    "case_posterior": {
+      "urti": 0.9999999999998583,
+      "bron": 1.2161313635712606e-17,
+      "pneu": 6.936789545428132e-18,
+      "flu": 1.4172583004331477e-13,
+      "sinu": 6.852783053849218e-22
+    },
+    "zero_frequency_terms": 41,
+    "examples": [
+      {
+        "feature": "E_97",
+        "disease": "pneu",
+        "value": 1,
+        "probability": 0.00015620118712902218
+      },
+      {
+        "feature": "E_97",
+        "disease": "sinu",
+        "value": 1,
+        "probability": 0.00015620118712902218
+      },
+      {
+        "feature": "E_77",
+        "disease": "flu",
+        "value": 1,
+        "probability": 0.00015620118712902218
+      },
+      {
+        "feature": "E_77",
+        "disease": "sinu",
+        "value": 1,
+        "probability": 0.00015620118712902218
+      },
+      {
+        "feature": "E_66",
+        "disease": "urti",
+        "value": 1,
+        "probability": 0.00015620118712902218
+      }
+    ]
+  },
+  {
+    "dataset": "course",
+    "alpha": 1.0,
+    "case_posterior": {
+      "urti": 0.9999999998568285,
+      "bron": 1.2289950979080846e-13,
+      "pneu": 7.001005613746953e-14,
+      "flu": 1.429778724582301e-10,
+      "sinu": 6.744636451574943e-16
+    },
+    "zero_frequency_terms": 41,
+    "examples": [
+      {
+        "feature": "E_97",
+        "disease": "pneu",
+        "value": 1,
+        "probability": 0.001557632398753894
+      },
+      {
+        "feature": "E_97",
+        "disease": "sinu",
+        "value": 1,
+        "probability": 0.001557632398753894
+      },
+      {
+        "feature": "E_77",
+        "disease": "flu",
+        "value": 1,
+        "probability": 0.001557632398753894
+      },
+      {
+        "feature": "E_77",
+        "disease": "sinu",
+        "value": 1,
+        "probability": 0.001557632398753894
+      },
+      {
+        "feature": "E_66",
+        "disease": "urti",
+        "value": 1,
+        "probability": 0.001557632398753894
+      }
+    ]
+  },
+  {
+    "dataset": "course",
+    "alpha": 5.0,
+    "case_posterior": {
+      "urti": 0.9999999813038304,
+      "bron": 8.033573140158008e-11,
+      "pneu": 4.553009515362158e-11,
+      "flu": 1.8560479560104076e-08,
+      "sinu": 9.824109223162836e-12
+    },
+    "zero_frequency_terms": 41,
+    "examples": [
+      {
+        "feature": "E_97",
+        "disease": "pneu",
+        "value": 1,
+        "probability": 0.007692307692307693
+      },
+      {
+        "feature": "E_97",
+        "disease": "sinu",
+        "value": 1,
+        "probability": 0.007692307692307693
+      },
+      {
+        "feature": "E_77",
+        "disease": "flu",
+        "value": 1,
+        "probability": 0.007692307692307693
+      },
+      {
+        "feature": "E_77",
+        "disease": "sinu",
+        "value": 1,
+        "probability": 0.007692307692307693
+      },
+      {
+        "feature": "E_66",
+        "disease": "urti",
+        "value": 1,
+        "probability": 0.007692307692307693
+      }
+    ]
+  },
+  {
+    "dataset": "extended",
+    "alpha": 0.1,
+    "case_posterior": {
+      "GERD": 0.9999993610800441,
+      "Stable angina": 9.180081579614896e-13,
+      "Unstable angina": 4.905789562561203e-13,
+      "Pericarditis": 6.389185473164453e-07
+    },
+    "zero_frequency_terms": 370,
+    "examples": [
+      {
+        "feature": "E_105",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.00020824656393169514
+      },
+      {
+        "feature": "E_105",
+        "disease": "Pericarditis",
+        "value": 1,
+        "probability": 0.00020824656393169514
+      },
+      {
+        "feature": "E_218",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.00020824656393169514
+      },
+      {
+        "feature": "E_218",
+        "disease": "Pericarditis",
+        "value": 1,
+        "probability": 0.00020824656393169514
+      },
+      {
+        "feature": "E_3",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.00020824656393169514
+      }
+    ]
+  },
+  {
+    "dataset": "extended",
+    "alpha": 1.0,
+    "case_posterior": {
+      "GERD": 0.9999415260177891,
+      "Stable angina": 8.577893232220546e-10,
+      "Unstable angina": 4.57075687771698e-10,
+      "Pericarditis": 5.847266734593458e-05
+    },
+    "zero_frequency_terms": 370,
+    "examples": [
+      {
+        "feature": "E_105",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.002074688796680498
+      },
+      {
+        "feature": "E_105",
+        "disease": "Pericarditis",
+        "value": 1,
+        "probability": 0.002074688796680498
+      },
+      {
+        "feature": "E_218",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.002074688796680498
+      },
+      {
+        "feature": "E_218",
+        "disease": "Pericarditis",
+        "value": 1,
+        "probability": 0.002074688796680498
+      },
+      {
+        "feature": "E_3",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.002074688796680498
+      }
+    ]
+  },
+  {
+    "dataset": "extended",
+    "alpha": 5.0,
+    "case_posterior": {
+      "GERD": 0.9989311307993393,
+      "Stable angina": 8.570406498048445e-08,
+      "Unstable angina": 4.51583151515361e-08,
+      "Pericarditis": 0.00106873833828075
+    },
+    "zero_frequency_terms": 370,
+    "examples": [
+      {
+        "feature": "E_105",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.01020408163265306
+      },
+      {
+        "feature": "E_105",
+        "disease": "Pericarditis",
+        "value": 1,
+        "probability": 0.01020408163265306
+      },
+      {
+        "feature": "E_218",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.01020408163265306
+      },
+      {
+        "feature": "E_218",
+        "disease": "Pericarditis",
+        "value": 1,
+        "probability": 0.01020408163265306
+      },
+      {
+        "feature": "E_3",
+        "disease": "GERD",
+        "value": 1,
+        "probability": 0.01020408163265306
+      }
+    ]
+  }
+]

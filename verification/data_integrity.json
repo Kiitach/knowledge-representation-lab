@@ -1,0 +1,12 @@
+{
+  "raw_files_unchanged": {
+    "extract.py": true,
+    "release_conditions.json": true,
+    "release_evidences.json": true,
+    "test.csv": true,
+    "train.csv": true
+  },
+  "derived_resampling_identical": true,
+  "derived_sha256": "6d7a00d133bb2b8c0afbf99094ec7d8a793a139594d83ef191db368f6712e65c",
+  "seed": 20261201
+}

@@ -1,0 +1,7678 @@
+{
+  "case": {
+    "id": "test.csv:row-1",
+    "source": "test.csv",
+    "data_row": 1,
+    "csv_line": 2,
+    "x": {
+      "E_0": 0,
+      "E_104": 0,
+      "E_105": 0,
+      "E_13": 0,
+      "E_173": 1,
+      "E_215": 0,
+      "E_217": 1,
+      "E_218": 0,
+      "E_225": 0,
+      "E_3": 0,
+      "E_69": 0,
+      "E_71": 0,
+      "E_56": "6",
+      "E_54": "V_112|V_161|V_180|V_181",
+      "age": "40–64",
+      "sex": "女"
+    },
+    "label": "GERD",
+    "age": 49,
+    "sex": "女",
+    "evidences": [
+      "E_53",
+      "E_54_@_V_112",
+      "E_54_@_V_161",
+      "E_54_@_V_180",
+      "E_54_@_V_181",
+      "E_55_@_V_29",
+      "E_55_@_V_101",
+      "E_55_@_V_103",
+      "E_56_@_6",
+      "E_57_@_V_29",
+      "E_57_@_V_101",
+      "E_58_@_3",
+      "E_59_@_2",
+      "E_70",
+      "E_78",
+      "E_98",
+      "E_140",
+      "E_167",
+      "E_173",
+      "E_201",
+      "E_204_@_V_10",
+      "E_217"
+    ],
+    "fingerprint": "5e6232f6c6d69a908668e21597c051b219c3e860baa34bff7306265059ecf9b5"
+  },
+  "candidates": {
+    "GERD": "胃食管反流",
+    "Stable angina": "稳定型心绞痛",
+    "Unstable angina": "不稳定型心绞痛",
+    "Pericarditis": "心包炎"
+  },
+  "selection_rule": "测试文件第一个属于预定四类的病例，不按预测结果筛选",
+  "parameters": {
+    "bn": "BN-alpha0.1",
+    "alpha": 0.1,
+    "tree": "ID3-depthNone-leaf1",
+    "tree_parameters": [
+      null,
+      1
+    ],
+    "basis": "validation accuracy; tie: smaller alpha / fewer nodes",
+    "train_n": 1920,
+    "validation_n": 480,
+    "test_n": 600
+  },
+  "stages": [
+    {
+      "stage": "先验",
+      "evidence": {},
+      "posterior": {
+        "GERD": 0.2500000000000003,
+        "Stable angina": 0.24999999999999975,
+        "Unstable angina": 0.24999999999999978,
+        "Pericarditis": 0.2500000000000003
+      },
+      "ranking": [
+        "GERD",
+        "Pericarditis",
+        "Unstable angina",
+        "Stable angina"
+      ],
+      "normalizer": 0.9999999999999982,
+      "log_normalizer": -1.7763568394002505e-15,
+      "order": [
+        "E_105",
+        "E_218",
+        "E_3",
+        "E_225",
+        "E_69",
+        "E_173",
+        "E_0",
+        "E_215",
+        "E_71",
+        "E_217",
+        "E_13",
+        "E_104",
+        "E_56",
+        "E_54",
+        "age",
+        "sex"
+      ],
+      "eliminations": 16,
+      "max_factor_rows": 440,
+      "milliseconds": 1.2565999932121485,
+      "median_ms": 0.7706000178586692
+    },
+    {
+      "stage": "一个阳性",
+      "evidence": {
+        "E_173": 1
+      },
+      "posterior": {
+        "GERD": 0.9992050874403816,
+        "Stable angina": 0.00026497085320614674,
+        "Unstable angina": 0.0002649708532061468,
+        "Pericarditis": 0.00026497085320614734
+      },
+      "ranking": [
+        "GERD",
+        "Pericarditis",
+        "Unstable angina",
+        "Stable angina"
+      ],
+      "normalizer": 0.19648063306955418,
+      "log_normalizer": -1.6271914119725945,
+      "order": [
+        "E_105",
+        "E_218",
+        "E_3",
+        "E_225",
+        "E_69",
+        "E_0",
+        "E_215",
+        "E_71",
+        "E_217",
+        "E_13",
+        "E_104",
+        "E_56",
+        "E_54",
+        "age",
+        "sex"
+      ],
+      "eliminations": 15,
+      "max_factor_rows": 440,
+      "milliseconds": 1.4659000153187662,
+      "median_ms": 0.6839999987278134
+    },
+    {
+      "stage": "多个阳性",
+      "evidence": {
+        "E_173": 1,
+        "E_217": 1
+      },
+      "posterior": {
+        "GERD": 0.999715312619323,
+        "Stable angina": 8.440183239754188e-08,
+        "Unstable angina": 8.44018323975419e-08,
+        "Pericarditis": 0.0002845185770121143
+      },
+      "ranking": [
+        "GERD",
+        "Pericarditis",
+        "Unstable angina",
+        "Stable angina"
+      ],
+      "normalizer": 0.12845287287453627,
+      "log_normalizer": -2.0521931899734627,
+      "order": [
+        "E_105",
+        "E_218",
+        "E_3",
+        "E_225",
+        "E_69",
+        "E_0",
+        "E_215",
+        "E_71",
+        "E_13",
+        "E_104",
+        "E_56",
+        "E_54",
+        "age",
+        "sex"
+      ],
+      "eliminations": 14,
+      "max_factor_rows": 440,
+      "milliseconds": 2.3358000034932047,
+      "median_ms": 0.7068999984767288
+    },
+    {
+      "stage": "加入阴性",
+      "evidence": {
+        "E_173": 1,
+        "E_217": 1,
+        "E_105": 0
+      },
+      "posterior": {
+        "GERD": 0.9997154486502112,
+        "Stable angina": 1.6367031171465307e-08,
+        "Unstable angina": 1.636703117146531e-08,
+        "Pericarditis": 0.0002845186157264505
+      },
+      "ranking": [
+        "GERD",
+        "Pericarditis",
+        "Unstable angina",
+        "Stable angina"
+      ],
+      "normalizer": 0.1284261055302409,
+      "log_normalizer": -2.0524015942933374,
+      "order": [
+        "E_218",
+        "E_3",
+        "E_225",
+        "E_69",
+        "E_0",
+        "E_215",
+        "E_71",
+        "E_13",
+        "E_104",
+        "E_56",
+        "E_54",
+        "age",
+        "sex"
+      ],
+      "eliminations": 13,
+      "max_factor_rows": 440,
+      "milliseconds": 1.2704999826382846,
+      "median_ms": 0.7093000167515129
+    },
+    {
+      "stage": "完整模型证据",
+      "evidence": {
+        "E_105": 0,
+        "E_218": 0,
+        "E_3": 0,
+        "E_225": 0,
+        "E_69": 0,
+        "E_173": 1,
+        "E_0": 0,
+        "E_215": 0,
+        "E_71": 0,
+        "E_217": 1,
+        "E_13": 0,
+        "E_104": 0,
+        "E_56": "6",
+        "E_54": "V_112|V_161|V_180|V_181",
+        "age": "40–64",
+        "sex": "女"
+      },
+      "posterior": {
+        "GERD": 0.9999993610800441,
+        "Stable angina": 9.180081579614896e-13,
+        "Unstable angina": 4.905789562561203e-13,
+        "Pericarditis": 6.389185473164453e-07
+      },
+      "ranking": [
+        "GERD",
+        "Pericarditis",
+        "Stable angina",
+        "Unstable angina"
+      ],
+      "normalizer": 1.2054934426125762e-05,
+      "log_normalizer": -11.326036485904146,
+      "order": [],
+      "eliminations": 0,
+      "max_factor_rows": 4,
+      "milliseconds": 0.6809000042267144,
+      "median_ms": 0.37700001848861575
+    }
+  ],
+  "derivation": {
+    "evidence": {
+      "E_173": 1,
+      "E_217": 1,
+      "E_105": 0
+    },
+    "classes": {
+      "GERD": {
+        "class_count": 480,
+        "training_n": 1920,
+        "prior": 0.25,
+        "terms": [
+          {
+            "feature": "E_173",
+            "value": 1,
+            "count": 377,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.7852977925864224
+          },
+          {
+            "feature": "E_217",
+            "value": 1,
+            "count": 314,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.6541024573094545
+          },
+          {
+            "feature": "E_105",
+            "value": 0,
+            "count": 480,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.9997917534360684
+          }
+        ],
+        "weight": 0.1283895617085643
+      },
+      "Stable angina": {
+        "class_count": 480,
+        "training_n": 1920,
+        "prior": 0.25,
+        "terms": [
+          {
+            "feature": "E_173",
+            "value": 1,
+            "count": 0,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.00020824656393169514
+          },
+          {
+            "feature": "E_217",
+            "value": 1,
+            "count": 0,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.00020824656393169514
+          },
+          {
+            "feature": "E_105",
+            "value": 0,
+            "count": 93,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.19387755102040816
+          }
+        ],
+        "weight": 2.1019540724433525e-09
+      },
+      "Unstable angina": {
+        "class_count": 480,
+        "training_n": 1920,
+        "prior": 0.25,
+        "terms": [
+          {
+            "feature": "E_173",
+            "value": 1,
+            "count": 0,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.00020824656393169514
+          },
+          {
+            "feature": "E_217",
+            "value": 1,
+            "count": 0,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.00020824656393169514
+          },
+          {
+            "feature": "E_105",
+            "value": 0,
+            "count": 93,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.19387755102040816
+          }
+        ],
+        "weight": 2.1019540724433525e-09
+      },
+      "Pericarditis": {
+        "class_count": 480,
+        "training_n": 1920,
+        "prior": 0.25,
+        "terms": [
+          {
+            "feature": "E_173",
+            "value": 1,
+            "count": 0,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.00020824656393169514
+          },
+          {
+            "feature": "E_217",
+            "value": 1,
+            "count": 337,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.7019991670137443
+          },
+          {
+            "feature": "E_105",
+            "value": 0,
+            "count": 480,
+            "class_observed": 480,
+            "domain_size": 2,
+            "alpha": 0.1,
+            "probability": 0.9997917534360684
+          }
+        ],
+        "weight": 3.653961776860324e-05
+      }
+    },
+    "normalizer": 0.12842610553024106,
+    "posterior": {
+      "GERD": 0.9997154486502111,
+      "Stable angina": 1.636703117146534e-08,
+      "Unstable angina": 1.636703117146534e-08,
+      "Pericarditis": 0.0002845186157264505
+    }
+  },
+  "full_inference": {
+    "posterior": {
+      "GERD": 0.9999993610800441,
+      "Stable angina": 9.180081579614896e-13,
+      "Unstable angina": 4.905789562561203e-13,
+      "Pericarditis": 6.389185473164453e-07
+    },
+    "ranking": [
+      "GERD",
+      "Pericarditis",
+      "Stable angina",
+      "Unstable angina"
+    ],
+    "normalizer": 1.2054934426125762e-05,
+    "log_normalizer": -11.326036485904146,
+    "order": [],
+    "eliminations": 0,
+    "max_factor_rows": 4,
+    "milliseconds": 0.8340000058524311,
+    "trace": [
+      {
+        "operation": "restrict",
+        "node": "Disease",
+        "input": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.25
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.25
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.25
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.25
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.25
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.25
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.25
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.25
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_105",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_105"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.19387755102040816
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.806122448979592
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.19387755102040816
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.806122448979592
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.19387755102040816
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.19387755102040816
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_218",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_218"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.15014577259475217
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.8498542274052479
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.2813411078717201
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.7186588921282799
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.15014577259475217
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.2813411078717201
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_3",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_3"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.16055810079133692
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.8394418992086631
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.16055810079133692
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_225",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_225"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.23760932944606414
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.762390670553936
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.21678467305289462
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.7832153269471054
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.23760932944606414
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.21678467305289462
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_69",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_69"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.2646813827571845
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.7353186172428156
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.24802165764264889
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.7519783423573512
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.2646813827571845
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.24802165764264889
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_173",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_173"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.21470220741357768
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.7852977925864224
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.7852977925864224
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_0",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_0"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.24177426072469804
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.758225739275302
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.24177426072469804
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_215",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_215"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.2521865889212828
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.7478134110787172
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.2521865889212828
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_71",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_71"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.3021657642648896
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.6978342357351104
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.3313202832153269
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.6686797167846731
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.3021657642648896
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.3313202832153269
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_217",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_217"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.3458975426905456
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.6541024573094545
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.29800083298625574
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.7019991670137443
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.6541024573094545
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.7019991670137443
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_13",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_13"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.2750937109537693
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.7249062890462308
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.2750937109537693
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_104",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_104"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "GERD",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            },
+            {
+              "values": [
+                "Stable angina",
+                0
+              ],
+              "weight": 0.3500624739691795
+            },
+            {
+              "values": [
+                "Stable angina",
+                1
+              ],
+              "weight": 0.6499375260308206
+            },
+            {
+              "values": [
+                "Unstable angina",
+                0
+              ],
+              "weight": 0.30841316118284046
+            },
+            {
+              "values": [
+                "Unstable angina",
+                1
+              ],
+              "weight": 0.6915868388171595
+            },
+            {
+              "values": [
+                "Pericarditis",
+                0
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Pericarditis",
+                1
+              ],
+              "weight": 0.00020824656393169514
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.3500624739691795
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.30841316118284046
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_56",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_56"
+          ],
+          "rows": 44,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                "0"
+              ],
+              "weight": 0.004364996882145084
+            },
+            {
+              "values": [
+                "GERD",
+                "1"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "GERD",
+                "2"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "GERD",
+                "3"
+              ],
+              "weight": 0.15194346289752647
+            },
+            {
+              "values": [
+                "GERD",
+                "4"
+              ],
+              "weight": 0.13323633340261898
+            },
+            {
+              "values": [
+                "GERD",
+                "5"
+              ],
+              "weight": 0.11868634379546872
+            },
+            {
+              "values": [
+                "GERD",
+                "6"
+              ],
+              "weight": 0.1373934732903762
+            },
+            {
+              "values": [
+                "GERD",
+                "7"
+              ],
+              "weight": 0.14155061317813342
+            },
+            {
+              "values": [
+                "GERD",
+                "8"
+              ],
+              "weight": 0.1561006027852837
+            },
+            {
+              "values": [
+                "GERD",
+                "9"
+              ],
+              "weight": 0.1561006027852837
+            },
+            {
+              "values": [
+                "GERD",
+                "10"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Stable angina",
+                "0"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Stable angina",
+                "1"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Stable angina",
+                "2"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Stable angina",
+                "3"
+              ],
+              "weight": 0.1768863022240698
+            },
+            {
+              "values": [
+                "Stable angina",
+                "4"
+              ],
+              "weight": 0.14570775306589065
+            },
+            {
+              "values": [
+                "Stable angina",
+                "5"
+              ],
+              "weight": 0.14570775306589065
+            },
+            {
+              "values": [
+                "Stable angina",
+                "6"
+              ],
+              "weight": 0.11868634379546872
+            },
+            {
+              "values": [
+                "Stable angina",
+                "7"
+              ],
+              "weight": 0.1311577634587404
+            },
+            {
+              "values": [
+                "Stable angina",
+                "8"
+              ],
+              "weight": 0.14155061317813342
+            },
+            {
+              "values": [
+                "Stable angina",
+                "9"
+              ],
+              "weight": 0.13947204323425483
+            },
+            {
+              "values": [
+                "Stable angina",
+                "10"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "0"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "1"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "2"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "3"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "4"
+              ],
+              "weight": 0.13947204323425483
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "5"
+              ],
+              "weight": 0.14362918312201203
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "6"
+              ],
+              "weight": 0.1540220328414051
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "7"
+              ],
+              "weight": 0.1561006027852837
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "8"
+              ],
+              "weight": 0.14570775306589065
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "9"
+              ],
+              "weight": 0.14986489295364788
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "10"
+              ],
+              "weight": 0.11037206401995427
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "0"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "1"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "2"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "3"
+              ],
+              "weight": 0.00020785699438786117
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "4"
+              ],
+              "weight": 0.16233631261691955
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "5"
+              ],
+              "weight": 0.12492205362710455
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "6"
+              ],
+              "weight": 0.14155061317813342
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "7"
+              ],
+              "weight": 0.1540220328414051
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "8"
+              ],
+              "weight": 0.13323633340261898
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "9"
+              ],
+              "weight": 0.1373934732903762
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "10"
+              ],
+              "weight": 0.14570775306589065
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.1373934732903762
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.11868634379546872
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.1540220328414051
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.14155061317813342
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "E_54",
+        "input": {
+          "scope": [
+            "Disease",
+            "E_54"
+          ],
+          "rows": 440,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                "V_11"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_180"
+              ],
+              "weight": 0.010386965376782077
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_180|V_181"
+              ],
+              "weight": 0.03279022403258656
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.05926680244399186
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.03075356415478615
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.018533604887983706
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_180|V_193"
+              ],
+              "weight": 0.018533604887983706
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_180|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_181"
+              ],
+              "weight": 0.012423625254582484
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_181|V_193"
+              ],
+              "weight": 0.03075356415478615
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.012423625254582484
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_181|V_196"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_193"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_179|V_193|V_196"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_180|V_181"
+              ],
+              "weight": 0.018533604887983706
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_180|V_181|V_193"
+              ],
+              "weight": 0.045010183299389
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.024643584521384928
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_180|V_181|V_196"
+              ],
+              "weight": 0.014460285132382891
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_180|V_193"
+              ],
+              "weight": 0.012423625254582484
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_180|V_193|V_196"
+              ],
+              "weight": 0.012423625254582484
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_180|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_181"
+              ],
+              "weight": 0.010386965376782077
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_181|V_193"
+              ],
+              "weight": 0.018533604887983706
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_181|V_193|V_196"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_181|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_193"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_161|V_193|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_180|V_181"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.014460285132382891
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.024643584521384928
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.010386965376782077
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_180|V_193"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_180|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_181"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_181|V_193"
+              ],
+              "weight": 0.016496945010183298
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_179|V_193"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_180"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_180|V_181"
+              ],
+              "weight": 0.012423625254582484
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_180|V_181|V_193"
+              ],
+              "weight": 0.014460285132382891
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_180|V_181|V_196"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_180|V_193"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_180|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_181"
+              ],
+              "weight": 0.010386965376782077
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_181|V_193"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_181|V_193|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_112|V_181|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_154"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_154|V_183"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_154|V_183|V_198"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_154|V_198"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_180"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_180|V_181"
+              ],
+              "weight": 0.024643584521384928
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.03075356415478615
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.03279022403258656
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_180|V_193"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.014460285132382891
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_181"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_181|V_193"
+              ],
+              "weight": 0.02260692464358452
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_181|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_193"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_193|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_179|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_180|V_181"
+              ],
+              "weight": 0.010386965376782077
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_180|V_181|V_193"
+              ],
+              "weight": 0.02260692464358452
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.020570264765784115
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_180|V_181|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_180|V_193"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_181"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_181|V_193"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_181|V_193|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_193"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_193|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_161|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_180|V_181"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.02260692464358452
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.010386965376782077
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_180|V_193"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_181"
+              ],
+              "weight": 0.006313645621181263
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_181|V_193"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_181|V_196"
+              ],
+              "weight": 0.008350305498981669
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_192"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_179|V_193"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_180|V_181|V_193"
+              ],
+              "weight": 0.012423625254582484
+            },
+            {
+              "values": [
+                "GERD",
+                "V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_180|V_193"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_180|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_181"
+              ],
+              "weight": 0.004276985743380856
+            },
+            {
+              "values": [
+                "GERD",
+                "V_181|V_193"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_181|V_193|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_183"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_183|V_198"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_192"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "V_193|V_196"
+              ],
+              "weight": 0.002240325865580448
+            },
+            {
+              "values": [
+                "GERD",
+                "V_198"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "GERD",
+                "__OTHER__"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_11"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_179|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_161|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_112|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_154"
+              ],
+              "weight": 0.0714867617107943
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_154|V_183"
+              ],
+              "weight": 0.14684317718940937
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_154|V_183|V_198"
+              ],
+              "weight": 0.31384928716904276
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_154|V_198"
+              ],
+              "weight": 0.17739307535641546
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_179|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_161|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_192"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_183"
+              ],
+              "weight": 0.0714867617107943
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_183|V_198"
+              ],
+              "weight": 0.11425661914460285
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_192"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Stable angina",
+                "V_198"
+              ],
+              "weight": 0.08370672097759674
+            },
+            {
+              "values": [
+                "Stable angina",
+                "__OTHER__"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_11"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_179|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_161|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_112|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_154"
+              ],
+              "weight": 0.03890020366598778
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_154|V_183"
+              ],
+              "weight": 0.14276985743380854
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_154|V_183|V_198"
+              ],
+              "weight": 0.37902240325865577
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_154|V_198"
+              ],
+              "weight": 0.11425661914460285
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_179|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_161|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_192"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_183"
+              ],
+              "weight": 0.06334012219959267
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_183|V_198"
+              ],
+              "weight": 0.14276985743380854
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_192"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "V_198"
+              ],
+              "weight": 0.0979633401221996
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "__OTHER__"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_11"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_179|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_161|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_112|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_154"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_154|V_183"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_154|V_183|V_198"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_154|V_198"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_180"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_179|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_161|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179"
+              ],
+              "weight": 0.25478615071283095
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_180|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_180|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_180|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_181|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_192"
+              ],
+              "weight": 0.5562118126272912
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_179|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_180|V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_180|V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_180|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_180|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_181"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_181|V_193"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_181|V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_183"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_183|V_198"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_192"
+              ],
+              "weight": 0.16720977596741343
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_193|V_196"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "V_198"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "__OTHER__"
+              ],
+              "weight": 0.00020366598778004074
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.018533604887983706
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.00020366598778004074
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.00020366598778004074
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "age",
+        "input": {
+          "scope": [
+            "Disease",
+            "age"
+          ],
+          "rows": 16,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                "未成年"
+              ],
+              "weight": 0.23959200666111574
+            },
+            {
+              "values": [
+                "GERD",
+                "18–39"
+              ],
+              "weight": 0.3166111573688593
+            },
+            {
+              "values": [
+                "GERD",
+                "40–64"
+              ],
+              "weight": 0.2978767693588676
+            },
+            {
+              "values": [
+                "GERD",
+                "65+"
+              ],
+              "weight": 0.14592006661115736
+            },
+            {
+              "values": [
+                "Stable angina",
+                "未成年"
+              ],
+              "weight": 0.0002081598667776853
+            },
+            {
+              "values": [
+                "Stable angina",
+                "18–39"
+              ],
+              "weight": 0.3936303080766028
+            },
+            {
+              "values": [
+                "Stable angina",
+                "40–64"
+              ],
+              "weight": 0.4310990840965862
+            },
+            {
+              "values": [
+                "Stable angina",
+                "65+"
+              ],
+              "weight": 0.1750624479600333
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "未成年"
+              ],
+              "weight": 0.0002081598667776853
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "18–39"
+              ],
+              "weight": 0.38738551207327226
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "40–64"
+              ],
+              "weight": 0.4310990840965862
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "65+"
+              ],
+              "weight": 0.18130724396336387
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "未成年"
+              ],
+              "weight": 0.10845129059117403
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "18–39"
+              ],
+              "weight": 0.3519983347210658
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "40–64"
+              ],
+              "weight": 0.36656952539550375
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "65+"
+              ],
+              "weight": 0.17298084929225646
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.2978767693588676
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.4310990840965862
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.4310990840965862
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.36656952539550375
+            }
+          ]
+        }
+      },
+      {
+        "operation": "restrict",
+        "node": "sex",
+        "input": {
+          "scope": [
+            "Disease",
+            "sex"
+          ],
+          "rows": 8,
+          "table": [
+            {
+              "values": [
+                "GERD",
+                "女"
+              ],
+              "weight": 0.4916701374427322
+            },
+            {
+              "values": [
+                "GERD",
+                "男"
+              ],
+              "weight": 0.5083298625572678
+            },
+            {
+              "values": [
+                "Stable angina",
+                "女"
+              ],
+              "weight": 0.5062473969179508
+            },
+            {
+              "values": [
+                "Stable angina",
+                "男"
+              ],
+              "weight": 0.49375260308204916
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "女"
+              ],
+              "weight": 0.4895876718034152
+            },
+            {
+              "values": [
+                "Unstable angina",
+                "男"
+              ],
+              "weight": 0.5104123281965848
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "女"
+              ],
+              "weight": 0.5145772594752187
+            },
+            {
+              "values": [
+                "Pericarditis",
+                "男"
+              ],
+              "weight": 0.48542274052478135
+            }
+          ]
+        },
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.4916701374427322
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.5062473969179508
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.4895876718034152
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.5145772594752187
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.25
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.25
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.25
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.25
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.19387755102040816
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.19387755102040816
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.9997917534360684
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.2499479383590171
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.04846938775510204
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.04846938775510204
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.2499479383590171
+            }
+          ]
+        },
+        "scale": 0.2499479383590171,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.19391793376379918
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.19391793376379918
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.19391793376379918
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.19391793376379918
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 1.0
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.15014577259475217
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.2813411078717201
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.9997917534360684
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.029115957984943607
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.0545570863213021
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.9997917534360684
+            }
+          ]
+        },
+        "scale": 0.9997917534360684,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.029122022546073566
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.05456845001351649
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.029122022546073566
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.05456845001351649
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 1.0
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.16055810079133692
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.029115957984943607
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.0545570863213021
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.16055810079133692
+            }
+          ]
+        },
+        "scale": 0.9997917534360684,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.029122022546073566
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.05456845001351649
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.16059154342845236
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.029122022546073566
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.05456845001351649
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.16059154342845236
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.23760932944606414
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.21678467305289462
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.9997917534360684
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.006919664249285701
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.011829603595183395
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.16055810079133692
+            }
+          ]
+        },
+        "scale": 0.9997917534360684,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.006921105545734208
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.011832067582601679
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.16059154342845236
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.006921105545734208
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.011832067582601679
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.16059154342845236
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.2646813827571845
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.24802165764264889
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.9997917534360684
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.0018318877860533482
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.002934609015176718
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.16055810079133692
+            }
+          ]
+        },
+        "scale": 0.9997917534360684,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 0.0018322693498496515
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 0.0029352202647112266
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 0.16059154342845236
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.0018322693498496515
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.0029352202647112266
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.16059154342845236
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.7852977925864224
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.00020824656393169514
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.00020824656393169514
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.00020824656393169514
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.7852977925864224
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 3.815637963035509e-07
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 6.112495345087936e-07
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 3.34426371154628e-05
+            }
+          ]
+        },
+        "scale": 0.7852977925864224,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 4.858842083929068e-07
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 7.783665512360717e-07
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.25859303708439e-05
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 4.858842083929068e-07
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 7.783665512360717e-07
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 4.25859303708439e-05
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.24177426072469804
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 4.857830246760403e-07
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 7.782044590762975e-07
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 1.0296181832684251e-05
+            }
+          ]
+        },
+        "scale": 0.9997917534360684,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 4.858842083929068e-07
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 7.783665512360717e-07
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 1.0298326423776249e-05
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 4.858842083929068e-07
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 7.783665512360717e-07
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 1.0298326423776249e-05
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.2521865889212828
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.9997917534360684
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.2521865889212828
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 4.857830246760403e-07
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 7.782044590762975e-07
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 1.0296181832684251e-05
+            }
+          ]
+        },
+        "scale": 0.2521865889212828,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 1.9262841325304257e-06
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 3.0858280862794224e-06
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.082763431919882e-05
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 1.9262841325304257e-06
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 3.0858280862794224e-06
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 4.082763431919882e-05
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.3021657642648896
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.3313202832153269
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.9997917534360684
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 5.82057117097386e-07
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 1.0223974354999085e-06
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.081913210463839e-05
+            }
+          ]
+        },
+        "scale": 0.9997917534360684,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 5.821783537391476e-07
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 1.0226103905999917e-06
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.082763431919882e-05
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 5.821783537391476e-07
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 1.0226103905999917e-06
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 4.082763431919882e-05
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.6541024573094545
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.00020824656393169514
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.00020824656393169514
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.7019991670137443
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.6541024573094545
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 1.2123664176158843e-10
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 2.129551000832969e-10
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 2.866096528321933e-05
+            }
+          ]
+        },
+        "scale": 0.6541024573094545,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 1.8534809097075694e-10
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 3.255684147086888e-10
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.381724141675237e-05
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 1.8534809097075694e-10
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 3.255684147086888e-10
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 4.381724141675237e-05
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.2750937109537693
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.9997917534360684
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 1.85309492867681e-10
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 8.956182337154893e-11
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.380811662678637e-05
+            }
+          ]
+        },
+        "scale": 0.9997917534360684,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 1.8534809097075694e-10
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 8.958047819832908e-11
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.381724141675237e-05
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 1.8534809097075694e-10
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 8.958047819832908e-11
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 4.381724141675237e-05
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.9997917534360684
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.3500624739691795
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.30841316118284046
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.9997917534360684
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.9997917534360684
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 6.488341127068772e-11
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 2.7627798461417193e-11
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.380811662678637e-05
+            }
+          ]
+        },
+        "scale": 0.9997917534360684,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 6.489692583250206e-11
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 2.7633553053889888e-11
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.381724141675237e-05
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 6.489692583250206e-11
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 2.7633553053889888e-11
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 4.381724141675237e-05
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.1373934732903762
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.11868634379546872
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.1540220328414051
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.14155061317813342
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.1373934732903762
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 7.702378850625374e-12
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 4.256176015990938e-12
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 6.202357390315601e-06
+            }
+          ]
+        },
+        "scale": 0.1373934732903762,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 5.6060733207804354e-11
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 3.0978007281289565e-11
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.514302784388557e-05
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 5.6060733207804354e-11
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 3.0978007281289565e-11
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 4.514302784388557e-05
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.018533604887983706
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.00020366598778004074
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.00020366598778004074
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.00020366598778004074
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.018533604887983706
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 1.1417664604440805e-14
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 6.309166452401134e-15
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 9.194099357206836e-09
+            }
+          ]
+        },
+        "scale": 0.018533604887983706,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 6.160520132725753e-13
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 3.404176624317535e-13
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 4.960772290536876e-07
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 6.160520132725753e-13
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 3.404176624317535e-13
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 4.960772290536876e-07
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.2978767693588676
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.4310990840965862
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.4310990840965862
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.36656952539550375
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.2978767693588676
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 2.655794586776652e-13
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 1.467537424846298e-13
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 1.8184679441372686e-07
+            }
+          ]
+        },
+        "scale": 0.2978767693588676,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 8.915749262665993e-13
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 4.926659531070312e-13
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 6.104765900513933e-07
+            }
+          ]
+        }
+      },
+      {
+        "operation": "multiply",
+        "stage": "final",
+        "inputs": [
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 1.0
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 8.915749262665993e-13
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 4.926659531070312e-13
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 6.104765900513933e-07
+              }
+            ]
+          },
+          {
+            "scope": [
+              "Disease"
+            ],
+            "rows": 4,
+            "table": [
+              {
+                "values": [
+                  "GERD"
+                ],
+                "weight": 0.4916701374427322
+              },
+              {
+                "values": [
+                  "Stable angina"
+                ],
+                "weight": 0.5062473969179508
+              },
+              {
+                "values": [
+                  "Unstable angina"
+                ],
+                "weight": 0.4895876718034152
+              },
+              {
+                "values": [
+                  "Pericarditis"
+                ],
+                "weight": 0.5145772594752187
+              }
+            ]
+          }
+        ],
+        "product": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 0.4916701374427322
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 4.5135748557977985e-13
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 2.4120317695848196e-13
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 3.1413737068242254e-07
+            }
+          ]
+        },
+        "scale": 0.4916701374427322,
+        "output": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 9.180087444955962e-13
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 4.905792696970057e-13
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 6.389189555345163e-07
+            }
+          ]
+        }
+      },
+      {
+        "operation": "normalize",
+        "scaled_weights": {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 4,
+          "table": [
+            {
+              "values": [
+                "GERD"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "Stable angina"
+              ],
+              "weight": 9.180087444955962e-13
+            },
+            {
+              "values": [
+                "Unstable angina"
+              ],
+              "weight": 4.905792696970057e-13
+            },
+            {
+              "values": [
+                "Pericarditis"
+              ],
+              "weight": 6.389189555345163e-07
+            }
+          ]
+        },
+        "scaled_z": 1.0000006389203642,
+        "log_scale": -11.326037124824305,
+        "log_z": -11.326036485904146,
+        "posterior": {
+          "GERD": 0.9999993610800441,
+          "Stable angina": 9.180081579614896e-13,
+          "Unstable angina": 4.905789562561203e-13,
+          "Pericarditis": 6.389185473164453e-07
+        }
+      }
+    ],
+    "median_ms": 0.3597000031732023
+  }
+}

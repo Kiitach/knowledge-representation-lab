@@ -1,0 +1,17 @@
+{
+  "body_words": 2628,
+  "chinese_characters": 2350,
+  "embedded_images": 6,
+  "relative_image_paths_valid": true,
+  "single_h1": true,
+  "formula_markers_valid": true,
+  "count_method": "第1至8章，含表格/图题/标题，排除代码块、图片语法及引用URL；中文字逐字，连续英文/数字词一次",
+  "tests_passed": 32,
+  "project_screenshots": 4,
+  "experiment_figures": 7,
+  "python_syntax_valid": true,
+  "tutorial_reproduction_verified": true,
+  "numerical_derivation_recomputed": true,
+  "staged_files": 58,
+  "staged_content_scan_passed": true
+}

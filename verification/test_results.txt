@@ -1,0 +1,43 @@
+test_change_evidence_updates_output (test_app.AppTests.test_change_evidence_updates_output) ... 2026-12-01 20:35:57.891 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_extended_case_and_parameters (test_app.AppTests.test_extended_case_and_parameters) ... 2026-12-01 20:35:59.737 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_no_evidence_equals_prior_and_order (test_app.AppTests.test_no_evidence_equals_prior_and_order) ... 2026-12-01 20:36:00.859 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_page_loads_and_matches_core (test_app.AppTests.test_page_loads_and_matches_core) ... 2026-12-01 20:36:01.851 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_unknown_fallback_and_reset (test_app.AppTests.test_unknown_fallback_and_reset) ... 2026-12-01 20:36:02.530 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_course_schema_and_bit_decoding (test_core.DataModelTests.test_course_schema_and_bit_decoding) ... ok
+test_cpt_probability_and_prior (test_core.DataModelTests.test_cpt_probability_and_prior) ... ok
+test_direct_validation_and_sum (test_core.DataModelTests.test_direct_validation_and_sum) ... ok
+test_labels_and_ids_never_features (test_core.DataModelTests.test_labels_and_ids_never_features) ... ok
+test_original_raw_case_if_available (test_core.DataModelTests.test_original_raw_case_if_available)
+本地有原始目录时核对原记录；克隆后无原始数据则明确跳过。 ... ok
+test_raw_binary_categorical_multi_encoding (test_core.DataModelTests.test_raw_binary_categorical_multi_encoding) ... ok
+test_raw_case_provenance_and_candidate_novelty (test_core.DataModelTests.test_raw_case_provenance_and_candidate_novelty) ... ok
+test_raw_model_domains_and_inference (test_core.DataModelTests.test_raw_model_domains_and_inference) ... ok
+test_smoothing_zero_and_multivalued (test_core.DataModelTests.test_smoothing_zero_and_multivalued) ... ok
+test_split_reproducible_and_disjoint (test_core.DataModelTests.test_split_reproducible_and_disjoint) ... ok
+test_unknown_differs_from_negative (test_core.DataModelTests.test_unknown_differs_from_negative) ... ok
+test_unknown_training_not_negative (test_core.DataModelTests.test_unknown_training_not_negative) ... ok
+test_disjoint_and_scalar (test_core.FactorTests.test_disjoint_and_scalar) ... ok
+test_multiply_shared_columns_different_order (test_core.FactorTests.test_multiply_shared_columns_different_order) ... ok
+test_restrict_positive_negative_unknown (test_core.FactorTests.test_restrict_positive_negative_unknown) ... ok
+test_sum_out_and_normalize (test_core.FactorTests.test_sum_out_and_normalize) ... ok
+test_zero_factor_rejected (test_core.FactorTests.test_zero_factor_rejected) ... ok
+test_all_orders_generic_network (test_core.InferenceTests.test_all_orders_generic_network) ... ok
+test_generic_network_matches_enumeration (test_core.InferenceTests.test_generic_network_matches_enumeration) ... ok
+test_invalid_evidence_order_query (test_core.InferenceTests.test_invalid_evidence_order_query) ... ok
+test_manual_chain (test_core.InferenceTests.test_manual_chain) ... ok
+test_numerical_underflow (test_core.InferenceTests.test_numerical_underflow) ... ok
+test_entropy_and_information_gain (test_core.TreeTests.test_entropy_and_information_gain) ... ok
+test_prediction_rules_coverage_and_size (test_core.TreeTests.test_prediction_rules_coverage_and_size) ... ok
+test_prepruning_min_leaf_and_depth (test_core.TreeTests.test_prepruning_min_leaf_and_depth) ... ok
+test_reproducible_tree (test_core.TreeTests.test_reproducible_tree) ... ok
+test_unknown_fallback_and_unseen_branch (test_core.TreeTests.test_unknown_fallback_and_unseen_branch) ... ok
+
+----------------------------------------------------------------------
+Ran 32 tests in 5.793s
+
+OK

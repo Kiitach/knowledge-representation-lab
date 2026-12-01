@@ -1,0 +1,28 @@
+{
+  "course": {
+    "bn": "BN-alpha0.1",
+    "alpha": 0.1,
+    "tree": "ID3-depthNone-leaf1",
+    "tree_parameters": [
+      null,
+      1
+    ],
+    "basis": "validation accuracy; tie: smaller alpha / fewer nodes",
+    "train_n": 3200,
+    "validation_n": 800,
+    "test_n": 1000
+  },
+  "extended": {
+    "bn": "BN-alpha0.1",
+    "alpha": 0.1,
+    "tree": "ID3-depthNone-leaf1",
+    "tree_parameters": [
+      null,
+      1
+    ],
+    "basis": "validation accuracy; tie: smaller alpha / fewer nodes",
+    "train_n": 1920,
+    "validation_n": 480,
+    "test_n": 600
+  }
+}

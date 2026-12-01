@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-01",
+  "tutorial_url": "https://relumeow.top/AIIntroduceCourse/ch4-kr/tutorial.html",
+  "course_data_sha256": "93985ace0304d2f8e1a21b105b20a19f617c6f487adb1cf15de8943465417b78",
+  "reference_package_sha256": "197716a2a29851ef9c6da7afc096b951815afce01b66922c3a36cd19350215fa",
+  "core_read": [
+    "data.py:load_dataset/age_group",
+    "bayes.py:estimate_network/restrict/multiply/sum_out/infer",
+    "tree.py:entropy/score_split/build_tree/predict/rules/tree_size",
+    "run.py:evaluate/render_report/main"
+  ],
+  "own_reference_reproduction": {
+    "贝叶斯网络": {
+      "accuracy": 0.978,
+      "matrix": [
+        [
+          196,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          1,
+          198,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          10,
+          189,
+          0,
+          0
+        ],
+        [
+          5,
+          0,
+          0,
+          195,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          200
+        ]
+      ]
+    },
+    "预剪枝决策树": {
+      "accuracy": 0.858,
+      "matrix": [
+        [
+          148,
+          0,
+          34,
+          0,
+          18
+        ],
+        [
+          23,
+          154,
+          0,
+          0,
+          23
+        ],
+        [
+          0,
+          10,
+          179,
+          0,
+          11
+        ],
+        [
+          10,
+          0,
+          11,
+          177,
+          2
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          200
+        ]
+      ],
+      "size": {
+        "nodes": 17,
+        "leaves": 9,
+        "depth": 4
+      }
+    },
+    "未设预剪枝限制": {
+      "accuracy": 0.965,
+      "matrix": [
+        [
+          189,
+          2,
+          1,
+          8,
+          0
+        ],
+        [
+          1,
+          191,
+          5,
+          0,
+          3
+        ],
+        [
+          1,
+          9,
+          190,
+          0,
+          0
+        ],
+        [
+          4,
+          0,
+          1,
+          195,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          200
+        ]
+      ],
+      "size": {
+        "nodes": 334,
+        "leaves": 180,
+        "depth": 18
+      }
+    }
+  }
+}

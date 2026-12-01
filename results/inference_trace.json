@@ -1,0 +1,4800 @@
+{
+  "posterior": {
+    "urti": 0.9999999999207609,
+    "bron": 2.990723742016498e-13,
+    "pneu": 1.072710987500459e-13,
+    "flu": 7.883252324546743e-11,
+    "sinu": 1.9688567429924287e-16
+  },
+  "ranking": [
+    "urti",
+    "flu",
+    "bron",
+    "pneu",
+    "sinu"
+  ],
+  "normalizer": 0.0010731664484263529,
+  "log_normalizer": -6.837141703015229,
+  "order": [
+    "E_123"
+  ],
+  "eliminations": 1,
+  "max_factor_rows": 10,
+  "milliseconds": 0.5110999918542802,
+  "trace": [
+    {
+      "operation": "restrict",
+      "node": "Disease",
+      "input": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.2
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.2
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.2
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.2
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.2
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.2
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.2
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.2
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.2
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.2
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_181",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_181"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.18703241895261846
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.8129675810473815
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.5498753117206983
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.45012468827930174
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.5773067331670823
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.4226932668329177
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.32917705735660846
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.6708229426433915
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.11845386533665836
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.8815461346633416
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.8129675810473815
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.45012468827930174
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.4226932668329177
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.6708229426433915
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.8815461346633416
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_97",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_97"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.22693266832917705
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.773067331670823
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.5224438902743143
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.4775561097256858
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.4688279301745636
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.5311720698254364
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.773067331670823
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.4775561097256858
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.5311720698254364
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_201",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_201"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.32917705735660846
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.6708229426433915
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.13341645885286782
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.8665835411471322
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.18703241895261846
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.8129675810473815
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.17830423940149626
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.8216957605985037
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.32169576059850374
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.6783042394014963
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.32917705735660846
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.13341645885286782
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.18703241895261846
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.17830423940149626
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.32169576059850374
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_77",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_77"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.6172069825436409
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.3827930174563591
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.23067331670822944
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.7693266832917706
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.1396508728179551
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.8603491271820449
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.3827930174563591
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.7693266832917706
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.8603491271820449
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_66",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_66"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.42643391521197005
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.57356608478803
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.30673316708229426
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.6932668329177057
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.42643391521197005
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.30673316708229426
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.9987531172069826
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_94",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_94"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.3204488778054863
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.6795511221945137
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.3478802992518703
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.6521197007481296
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.3204488778054863
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.3478802992518703
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.9987531172069826
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_50",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_50"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.3640897755610973
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.6359102244389028
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.3192019950124688
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.6807980049875312
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.6359102244389028
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.6807980049875312
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_144",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_144"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.40523690773067333
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.5947630922693267
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.26059850374064836
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.7394014962593516
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.2955112219451372
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.7044887780548629
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.5947630922693267
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.7394014962593516
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.7044887780548629
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_161",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_161"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.3254364089775561
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.6745635910224439
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.4102244389027431
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.5897755610972568
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.3254364089775561
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.4102244389027431
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.9987531172069826
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_88",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_88"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.22693266832917705
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.773067331670823
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.22693266832917705
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.9987531172069826
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_219",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_219"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.4251870324189526
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.5748129675810474
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.4089775561097257
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.5910224438902744
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.4251870324189526
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.4089775561097257
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.9987531172069826
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_214",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_214"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.42144638403990026
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.5785536159600998
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.42144638403990026
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.9987531172069826
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_79",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_79"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.43266832917705733
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.5673316708229427
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.39526184538653364
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.6047381546134664
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.3628428927680798
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.6371571072319202
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.22194513715710723
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.7780548628428927
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.43266832917705733
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.39526184538653364
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.3628428927680798
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.22194513715710723
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.9987531172069826
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_123",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_123"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.20199501246882792
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.7980049875311721
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.26683291770573564
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.7331670822942643
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease",
+          "E_123"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.20199501246882792
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.7980049875311721
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.26683291770573564
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.7331670822942643
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_222",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_222"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.3553615960099751
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.6446384039900249
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.6446384039900249
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      }
+    },
+    {
+      "operation": "restrict",
+      "node": "E_41",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_41"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.35286783042394015
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.6471321695760599
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.6471321695760599
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      }
+    },
+    {
+      "operation": "sum_out",
+      "variable": "E_123",
+      "input": {
+        "scope": [
+          "Disease",
+          "E_123"
+        ],
+        "rows": 10,
+        "table": [
+          {
+            "values": [
+              "urti",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "urti",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "bron",
+              0
+            ],
+            "weight": 0.20199501246882792
+          },
+          {
+            "values": [
+              "bron",
+              1
+            ],
+            "weight": 0.7980049875311721
+          },
+          {
+            "values": [
+              "pneu",
+              0
+            ],
+            "weight": 0.26683291770573564
+          },
+          {
+            "values": [
+              "pneu",
+              1
+            ],
+            "weight": 0.7331670822942643
+          },
+          {
+            "values": [
+              "flu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "flu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          },
+          {
+            "values": [
+              "sinu",
+              0
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "sinu",
+              1
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.2
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.2
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.2
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.2
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.2
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.8129675810473815
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.45012468827930174
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.4226932668329177
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.6708229426433915
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.8815461346633416
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.16259351620947632
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.09002493765586035
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.08453865336658355
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.1341645885286783
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.17630922693266834
+          }
+        ]
+      },
+      "scale": 0.17630922693266834,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9222065063649222
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.5106082036775106
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.4794908062234795
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.7609618104667608
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.0
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.9222065063649222
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.5106082036775106
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.4794908062234795
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.7609618104667608
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 1.0
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.773067331670823
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.4775561097256858
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.5311720698254364
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.0012468827930174563
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.7129277231250022
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.24384406734225256
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0005978688356901241
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.4042016599237408
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0012468827930174563
+          }
+        ]
+      },
+      "scale": 0.7129277231250022,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.3420319612111617
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0008386107263012073
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.5669602216505045
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0017489610132594498
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.3420319612111617
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.0008386107263012073
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.5669602216505045
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.0017489610132594498
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.32917705735660846
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.13341645885286782
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.18703241895261846
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.17830423940149626
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.32169576059850374
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.32917705735660846
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.045632693079294635
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.00015684739269972706
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.10109141109229694
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0005626333434176285
+          }
+        ]
+      },
+      "scale": 0.32917705735660846,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.13862659033937236
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0004764833672165951
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.3071034533940233
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 0.0017092118993217353
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.13862659033937236
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.0004764833672165951
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.3071034533940233
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.0017092118993217353
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.3827930174563591
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.7693266832917706
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.8603491271820449
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.0012468827930174563
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.3827930174563591
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.10664913496183634
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0004099420491015594
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.000382922011713246
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.131186906884957e-06
+          }
+        ]
+      },
+      "scale": 0.3827930174563591,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.27860783791333144
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.001070923528923292
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0010003369817394895
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 5.5674654701033735e-06
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.27860783791333144
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.001070923528923292
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.0010003369817394895
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 5.5674654701033735e-06
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.42643391521197005
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.30673316708229426
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.9987531172069826
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.11880783113012387
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0003284877657295883
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0009990896787697395
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 5.560523493207983e-06
+          }
+        ]
+      },
+      "scale": 0.9987531172069826,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.11895615551355723
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.00032889786281539306
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0010003369817394895
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 5.5674654701033735e-06
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.11895615551355723
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.00032889786281539306
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.0010003369817394895
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 5.5674654701033735e-06
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.3204488778054863
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.3478802992518703
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.9987531172069826
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.11880783113012387
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.0001053949510518155
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0003479975285602463
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 5.560523493207983e-06
+          }
+        ]
+      },
+      "scale": 0.9987531172069826,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.11895615551355723
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 0.00010552653026661177
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0003484319824036424
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 5.5674654701033735e-06
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.11895615551355723
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.00010552653026661177
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.0003484319824036424
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 5.5674654701033735e-06
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.6359102244389028
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.6807980049875312
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.0012468827930174563
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.6359102244389028
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.00014832438343336313
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 1.3157921479627402e-07
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0002372117984942503
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 6.94197689539074e-09
+          }
+        ]
+      },
+      "scale": 0.6359102244389028,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 0.000233247363752073
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 2.069147652286505e-07
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.00037302718116154654
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.0916598960987006e-08
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.000233247363752073
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 2.069147652286505e-07
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.00037302718116154654
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 1.0916598960987006e-08
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.5947630922693267
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.7394014962593516
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.7044887780548629
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.0012468827930174563
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.5947630922693267
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 2.908321243791434e-07
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 1.5299308700821664e-07
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0002627934630377479
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.361171940272694e-11
+          }
+        ]
+      },
+      "scale": 0.5947630922693267,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 4.889881839666101e-07
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 2.5723365991737895e-07
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.0004418456129062344
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.2885951700182403e-11
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 4.889881839666101e-07
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 2.5723365991737895e-07
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.0004418456129062344
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 2.2885951700182403e-11
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.3254364089775561
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.4102244389027431
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.9987531172069826
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 4.883784730140333e-07
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 8.371319855166571e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.00018125586863609864
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.285741560080562e-11
+          }
+        ]
+      },
+      "scale": 0.9987531172069826,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 4.889881839666102e-07
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 8.381770941128077e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 0.00018148215561317242
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.2885951700182403e-11
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 4.889881839666102e-07
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 8.381770941128077e-08
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.00018148215561317242
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 2.2885951700182403e-11
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.22693266832917705
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.9987531172069826
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 4.883784730140333e-07
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 8.371319855166571e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 4.118422982742816e-05
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.285741560080562e-11
+          }
+        ]
+      },
+      "scale": 0.9987531172069826,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 4.889881839666102e-07
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 8.381770941128077e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 4.1235645844690866e-05
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.2885951700182403e-11
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 4.889881839666102e-07
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 8.381770941128077e-08
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 4.1235645844690866e-05
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 2.2885951700182403e-11
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.4251870324189526
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.4089775561097257
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.9987531172069826
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 2.0791143482869585e-07
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 3.4279561953740764e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 4.118422982742816e-05
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.285741560080562e-11
+          }
+        ]
+      },
+      "scale": 0.9987531172069826,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 2.0817099966618486e-07
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 3.432235791123607e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 4.1235645844690866e-05
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.2885951700182403e-11
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 2.0817099966618486e-07
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 3.432235791123607e-08
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 4.1235645844690866e-05
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 2.2885951700182403e-11
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.42144638403990026
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.9987531172069826
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.9987531172069826
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.9987531172069826
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 8.77329150712849e-08
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 3.4279561953740764e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 4.118422982742816e-05
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.285741560080562e-11
+          }
+        ]
+      },
+      "scale": 0.9987531172069826,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 8.784244430358363e-08
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 3.432235791123607e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 4.1235645844690866e-05
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.2885951700182403e-11
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 8.784244430358363e-08
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 3.432235791123607e-08
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 4.1235645844690866e-05
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 2.2885951700182403e-11
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.43266832917705733
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.39526184538653364
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.3628428927680798
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.22194513715710723
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.9987531172069826
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.43266832917705733
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 3.472076663869827e-08
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 1.2453623631134285e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 9.152051072761813e-06
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 2.285741560080562e-11
+          }
+        ]
+      },
+      "scale": 0.43266832917705733,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 8.024799666926805e-08
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 2.878330303218933e-08
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 2.1152579136469666e-05
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 5.2828954789181865e-11
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 8.024799666926805e-08
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 2.878330303218933e-08
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 2.1152579136469666e-05
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 5.2828954789181865e-11
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.6446384039900249
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.0012468827930174563
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.6446384039900249
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 1.0005984622103249e-10
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 3.588940527704405e-11
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 2.637478695320407e-08
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 6.587151469972801e-14
+          }
+        ]
+      },
+      "scale": 0.6446384039900249,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 1.5521856222295562e-10
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 5.5673700255685356e-11
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 4.0914079567639587e-08
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.02183664969404e-13
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 1.5521856222295562e-10
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 5.5673700255685356e-11
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 4.0914079567639587e-08
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 1.02183664969404e-13
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 0.6471321695760599
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 0.0012468827930174563
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 0.0012468827930174563
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 0.6471321695760599
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 1.9353935439271273e-13
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 6.941857887242563e-14
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 5.101506180503689e-11
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.2741105357781047e-16
+          }
+        ]
+      },
+      "scale": 0.6471321695760599,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 2.99072374225348e-13
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 1.0727109875854596e-13
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 7.883252325171404e-11
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.968856743148439e-16
+          }
+        ]
+      }
+    },
+    {
+      "operation": "multiply",
+      "stage": "final",
+      "inputs": [
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 2.99072374225348e-13
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 1.0727109875854596e-13
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 7.883252325171404e-11
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 1.968856743148439e-16
+            }
+          ]
+        },
+        {
+          "scope": [
+            "Disease"
+          ],
+          "rows": 5,
+          "table": [
+            {
+              "values": [
+                "urti"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "bron"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "pneu"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "flu"
+              ],
+              "weight": 1.0
+            },
+            {
+              "values": [
+                "sinu"
+              ],
+              "weight": 1.0
+            }
+          ]
+        }
+      ],
+      "product": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 2.99072374225348e-13
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 1.0727109875854596e-13
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 7.883252325171404e-11
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.968856743148439e-16
+          }
+        ]
+      },
+      "scale": 1.0,
+      "output": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 2.99072374225348e-13
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 1.0727109875854596e-13
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 7.883252325171404e-11
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.968856743148439e-16
+          }
+        ]
+      }
+    },
+    {
+      "operation": "normalize",
+      "scaled_weights": {
+        "scope": [
+          "Disease"
+        ],
+        "rows": 5,
+        "table": [
+          {
+            "values": [
+              "urti"
+            ],
+            "weight": 1.0
+          },
+          {
+            "values": [
+              "bron"
+            ],
+            "weight": 2.99072374225348e-13
+          },
+          {
+            "values": [
+              "pneu"
+            ],
+            "weight": 1.0727109875854596e-13
+          },
+          {
+            "values": [
+              "flu"
+            ],
+            "weight": 7.883252325171404e-11
+          },
+          {
+            "values": [
+              "sinu"
+            ],
+            "weight": 1.968856743148439e-16
+          }
+        ]
+      },
+      "scaled_z": 1.000000000079239,
+      "log_scale": -6.837141703094468,
+      "log_z": -6.837141703015229,
+      "posterior": {
+        "urti": 0.9999999999207609,
+        "bron": 2.990723742016498e-13,
+        "pneu": 1.072710987500459e-13,
+        "flu": 7.883252324546743e-11,
+        "sinu": 1.9688567429924287e-16
+      }
+    }
+  ],
+  "median_ms": 0.29479997465386987
+}
