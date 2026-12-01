@@ -10,7 +10,7 @@
 | T04 | 从零搭建疾病诊断系统 | 标准库BN/因子VE/ID3；无封装算法替代 | 2、4 | src/、tests/test_core.py | [x] |
 | T05 | 使用课程或完整DDXPlus | 两套数据加载；保留来源、原始划分 | 3 | raw_inventory.json、data/、prepare_data.py | [x] |
 | T06 | 实际运行 | 实际启动Streamlit，验证两数据集和证据交互 | 5 | report/assets/screenshots/、tests/test_app.py | [x] |
-| T07 | 上传GitHub仓库 | 建立公开仓库、提交、推送与远程核对 | 标题、9 | remote_verification.json | [ ] 待最终远程核对 |
+| T07 | 上传GitHub仓库 | 建立公开仓库、提交、推送与远程核对 | 标题、9 | remote_verification.json | [x] 公开访问及已推送提交核对通过 |
 | T08 | 报告含项目截图 | 4张真实本地界面截图 | 5、7 | report/assets/screenshots/01–04 PNG | [x] |
 | T09 | 撰写实验报告 | 本地身份稿和匿名公开稿、相对图片、公式 | 1–9 | report/实验报告_公开版.md、delivery_checks.json | [x] |
 | T10 | 总结与心得 | 基于真实问题、结果、局限和AI辅助过程 | 8 | 正式报告第8节 | [x] |
@@ -38,8 +38,8 @@
 | U14 | 核验界面与核心一致 | Streamlit AppTest读取实际概率表对照独立公式；实际浏览器检查 | [x] tests/test_app.py |
 | U15 | Markdown字数、图片、公式渲染 | 单一级标题、9章、4截图2选图、正文在1500–3000；KaTeX真实渲染无错误 | [x] delivery_checks.json、render_verification.json |
 | U16 | README与复现 | 依赖、安装、启动、测试、批量实验、原始数据配置、许可、范围 | [x] README.md、requirements.txt |
-| U17 | 不发布身份、凭据、大型原数据 | 身份稿忽略；公开匿名稿；暂存逐文件检查 | [ ] 待最终暂存及远程核对 |
-| U18 | 报告包含真实Repo链接并远程验证 | 使用实际创建的公开仓库地址，不虚构状态 | [ ] 待远程推送验收 |
+| U17 | 不发布身份、凭据、大型原数据 | 身份稿忽略；公开匿名稿；暂存逐文件检查 | [x] 暂存身份/凭据/大文件扫描及远程树核对通过 |
+| U18 | 报告包含真实Repo链接并远程验证 | 使用实际创建的公开仓库地址，不虚构状态 | [x] 已推送，远程页面及内容验收通过 |
 
 ## 提交前自检
 
@@ -92,9 +92,9 @@
 
 - [x] 创建独立本地Git仓库，保留初始化默认master分支。
 - [x] 实际创建公开GitHub仓库，教师可匿名访问。
-- [ ] 完成最终提交和推送，核对远端HEAD与本地HEAD一致。
-- [ ] 核验远程README、报告、源代码、依赖与全部图片。
-- [ ] 最终核对暂存及远程无身份稿、凭据、原始大数据、虚拟环境与无关作业。
+- [x] 完成提交和推送，远端HEAD与本地HEAD一致；最终核对见local_final_remote.json。
+- [x] 核验远程README、报告、源代码、依赖与全部图片。
+- [x] 暂存及远程无身份稿、凭据、原始大数据、虚拟环境与无关作业。
 - [x] README完整，依赖版本与实际Python最低要求核对。
 - [x] 数据许可、署名、派生处理和原始数据获取/配置说明齐全。
 - [x] 本地正式Markdown报告含正确学生信息、课程、日期与真实GitHub链接。

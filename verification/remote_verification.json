@@ -1,0 +1,16 @@
+{
+  "verified_at_utc": "2026-12-01T12:40:53.263826+00:00",
+  "repository": "https://github.com/Kiitach/knowledge-representation-lab",
+  "public": true,
+  "anonymous_http_status": 200,
+  "branch": "master",
+  "local_head": "0552011f00aafcab109aeae598315cd2305322f9",
+  "remote_head": "0552011f00aafcab109aeae598315cd2305322f9",
+  "heads_match": true,
+  "blob_count": 58,
+  "all_committed_blobs_match": true,
+  "readme_report_source_dependencies_present": true,
+  "report_screenshots_present": 4,
+  "large_original_data_and_environment_absent": true,
+  "scope": "此文件记录被核对的已推送提交，不宣称自身文件已存在于该提交；最后一次核对另保存在忽略的local_final_remote.json"
+}
