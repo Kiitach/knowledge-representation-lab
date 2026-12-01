@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-01",
+  "python": "3.14.10 (tags/v3.14.10:b703b2c, Oct 25 2026, 17:36:52) [MSC v.1944 64 bit (AMD64)]",
+  "isolated_virtualenv": true,
+  "inherits_system_packages": false,
+  "installed_from": "requirements.txt",
+  "requirements_sha256": "9e874c1eb03ab337b75aa57c9e9aa7abc558bfa473d5cf2277111aec3c8f7dfa",
+  "packages": {
+    "streamlit": "1.67.0",
+    "matplotlib": "3.11.2",
+    "Markdown": "3.11.4",
+    "pymdown-extensions": "13.1.2",
+    "pandas": "3.1.2",
+    "numpy": "2.5.5"
+  },
+  "tests_passed": 32,
+  "skipped": 0,
+  "test_runtime_seconds": 17.476,
+  "result": "OK",
+  "scope": "同一台Windows电脑上的独立虚拟环境，未声明跨电脑或跨操作系统实测。"
+}
