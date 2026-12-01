@@ -51,7 +51,7 @@ python -m venv .venv
 .venv/Scripts/python.exe experiments/run_experiments.py
 ```
 
-实际 **32项测试通过**，含5项 Streamlit 实际会话检查。只有原始记录核对测试依赖完整CSV；未配置原始目录时会明确 skip，其余测试可用仓库数据运行。实验脚本固定遍历α=0.1/1/5、ID3深度2/4/不限制，先在验证集选参并写 `selection.json`，然后评估预设测试对照，不根据测试结果改配置。`results/raw_results.csv` 保存逐例预测与计时；`summary_results.csv` 保存配置统计；`evaluation.json` 包含混淆矩阵、Macro-F1、逐类召回和BN Top-3。
+实际 **32项测试通过**，含5项 Streamlit 实际会话检查。另在不继承系统包的全新虚拟环境中，仅按 `requirements.txt` 安装后再次32项通过，见 `verification/reproduction_environment.json`。只有原始记录核对测试依赖完整CSV；未配置原始目录时会明确 skip，其余测试可用仓库数据运行。实验脚本固定遍历α=0.1/1/5、ID3深度2/4/不限制，先在验证集选参并写 `selection.json`，然后评估预设测试对照，不根据测试结果改配置。`results/raw_results.csv` 保存逐例预测与计时；`summary_results.csv` 保存配置统计；`evaluation.json` 包含混淆矩阵、Macro-F1、逐类召回和BN Top-3。
 
 当前主要结果：
 

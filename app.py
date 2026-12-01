@@ -130,7 +130,7 @@ with tabs[0]:
                          format_func=lambda v, spec=spec: value_name(spec, v),
                          help=spec['name'])
     with st.expander('数据来源、真实标签与输入分离说明'):
-        st.write(f"核对标签：{labels[case['label']]}。标签只用于显示与评估。")
+        st.write(f"原始记录标签：{labels[case['label']]}。编辑证据后，该标签仅作来源参考，不作为自定义输入的金标准；标签始终不参与推理。")
         st.write('完整来源病例的未列二元项按未合成处理为0；类别/多选未列项按数据定义默认值。此规则仅适用于完整合成快照；手工输入的不知道始终省略。')
         if 'source' in case:
             st.json({k: case[k] for k in ['source', 'data_row', 'csv_line', 'evidences']})

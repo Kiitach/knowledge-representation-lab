@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-01",
+  "repository": "https://github.com/Kiitach/knowledge-representation-lab",
+  "readme_rendered": true,
+  "readme_images_loaded": 2,
+  "report": {
+    "reportHeading": "知识表达与推理实验报告——基于贝叶斯网络的疾病诊断系统",
+    "images": [
+      {
+        "src": "/Kiitach/knowledge-representation-lab/raw/master/report/assets/screenshots/01_input.png",
+        "ok": true
+      },
+      {
+        "src": "/Kiitach/knowledge-representation-lab/raw/master/report/assets/screenshots/02_bayes.png",
+        "ok": true
+      },
+      {
+        "src": "/Kiitach/knowledge-representation-lab/raw/master/report/assets/screenshots/03_tree.png",
+        "ok": true
+      },
+      {
+        "src": "/Kiitach/knowledge-representation-lab/raw/master/report/assets/screenshots/04_extended.png",
+        "ok": true
+      },
+      {
+        "src": "/Kiitach/knowledge-representation-lab/raw/master/report/assets/figures/02_model_comparison.png",
+        "ok": true
+      },
+      {
+        "src": "/Kiitach/knowledge-representation-lab/raw/master/report/assets/figures/03_extended_stages.png",
+        "ok": true
+      }
+    ],
+    "mathRenderers": 7,
+    "literalDollarParagraphs": 0,
+    "hasSummary": true
+  },
+  "method": "真实匿名Chromium浏览器检查GitHub README与公开报告页面"
+}
